@@ -4,7 +4,7 @@ Offline read-aloud voices for Yaanstep apps (first user: Yaanstep Diya on Androi
 
 **Status: draft.** The licence notes below were read from each voice's model card. They have NOT been reviewed by a lawyer or yet by the Yaanstep team's legal reviewer. Do not rely on them as legal advice.
 
-## Files (see the Releases page)
+## Files (in the voices/ folder)
 
 | File | Voice | Language | Source data | Licence of the data |
 |---|---|---|---|---|
@@ -31,4 +31,4 @@ The voices turn text into sounds using eSpeak NG rules (espeak-ng-data). eSpeak 
 
 ## Checksums
 
-Run `sha256sum -c SHA256SUMS.txt` next to the downloaded files.
+Run `sha256sum -c SHA256SUMS.txt` next to the downloaded files (the list gives file names without the voices/ folder).
