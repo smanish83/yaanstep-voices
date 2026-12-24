@@ -1,0 +1,6 @@
+4135ccf82e1f40613491c0874d4945ae9e9c7840933d8e25a6f9e003d9ebf533  espeak-ng-data.tar.bz2
+26c6ce88b77e6476b2b61fcb3e0f6a3d4d7ded35d2ba323f90459a9c58c24bd6  vits-piper-en_US-joe-medium.tar.bz2
+6317f4075d23a1dd049d88d7c7e0cc3c7778638819c0fa1da577c5da1474c045  vits-piper-en_US-ljspeech-medium.tar.bz2
+12644dc70455ec8cb48c6cd179c5a7c6a7cf5944c1a335c32f99cf3ef70cf2db  vits-piper-gu_IN-google-medium.tar.bz2
+f1a8582df53a4f0d67387567b2fa2814f41a88c272598f8d4f813a876b3419d0  vits-piper-mr_IN-google-medium.tar.bz2
+38e94500b19214178eaadb7de04da5b13f9b46851629398c79150b285b8bea1e  vits-piper-ne_NP-google-medium.tar.bz2
